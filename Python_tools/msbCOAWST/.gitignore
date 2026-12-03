@@ -1,0 +1,35 @@
+# Local secrets, configuration and environment
+.env
+.env.*
+!.env.example
+config/local.*
+*.pem
+*.key
+id_rsa*
+
+# Numerical model data remain on Yacumama
+*.nc
+*.nc4
+*.grb
+*.grb2
+*.grib
+*.grib2
+*.h5
+*.hdf5
+*.zarr/
+*.mat
+
+# Operational products / logs
+logs/
+work/
+validation/output/
+*.log
+
+# Python build/test caches
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/

@@ -1,0 +1,13 @@
+{
+  "mode": "development_only",
+  "grid_filename": "Concorde_d4r_exp_kdpass2_BC_shipfix.nc",
+  "data_access": "local_filesystem_only",
+  "paths": {
+    "production_root": "${MSBCOAWST_DAILY_ROOT}",
+    "forcing_archive": "${MSBCOAWST_FORCING_DIR}",
+    "boundary_archive": "${MSBCOAWST_BOUNDARY_DIR}",
+    "grid": "${MSBCOAWST_GRID_FILE}",
+    "validation_output": "${MSBCOAWST_VALIDATION_DIR}"
+  },
+  "note": "Example only. Current date-planning CLI does not consume this file."
+}
